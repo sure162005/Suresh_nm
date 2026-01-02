@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Suresh",
+      "email": "suresh@gmail.com",
+      "age": "22"
+    },
+    {
+      "id": 2,
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "age": 22
+    },
+    {
+      "id": 4,
+      "name": "Venkatesan",
+      "email": "venkatesan@gmail.com",
+      "age": 22
+    },
+    {
+      "id": 5,
+      "name": "Kathir",
+      "email": "kathir@gmail.com",
+      "age": 23
+    },
+    {
+      "id": 1767352716316,
+      "name": "ashith",
+      "email": "ashithaj@gmail.com",
+      "age": "20"
+    }
+  ]
+}
